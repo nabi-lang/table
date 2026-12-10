@@ -17,7 +17,7 @@ group-bys and sorts use every core.
 nabi add table
 ```
 
-Needs Nabi 0.1 or later.
+Needs Nabi 0.2 or later.
 
 ## Usage
 
