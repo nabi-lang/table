@@ -8,7 +8,7 @@
 
 use pkg::column::bitmap::Bitmap;
 use pkg::column::{Data, parse_bool, parse_f64, parse_i64};
-use pkg::{Column, Date, DateTime, DType, Table, TableError, Value};
+use pkg::{Column, DType, Date, DateTime, Table, TableError, Value};
 use std::fs;
 
 /// How to read or write CSV. Start from `Csv::new()` and change what

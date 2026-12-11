@@ -5,7 +5,7 @@
 pub(pkg) mod bitmap;
 
 use pkg::column::bitmap::Bitmap;
-use pkg::{Date, DateTime, DType, TableError, Value};
+use pkg::{DType, Date, DateTime, TableError, Value};
 use core::array::Array;
 
 /// The storage of a column. `Cat` is a code per row into `levels`.
