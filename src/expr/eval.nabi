@@ -7,7 +7,7 @@ use pkg::column::{Data, mapl};
 use pkg::expr::window;
 use pkg::expr::{Cum, Fun, Node, Op, Roll, TextOp};
 use pkg::frame::fill;
-use pkg::{Column, Date, DateTime, DType, Expr, Table, TableError, Value};
+use pkg::{Column, DType, Date, DateTime, Expr, Table, TableError, Value};
 
 /// A node's value: a column of the table's length, or one scalar.
 #[derive(Clone)]

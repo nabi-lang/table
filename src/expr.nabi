@@ -5,7 +5,7 @@
 pub(pkg) mod eval;
 pub(pkg) mod window;
 
-use pkg::{Date, DateTime, DType, Value};
+use pkg::{DType, Date, DateTime, Value};
 
 /// A computed column: names columns with `col`, scalars with `lit` (or
 /// a plain number, string, bool or date on either side of an

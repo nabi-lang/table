@@ -1,6 +1,6 @@
 //! One cell, the element type of rows and the scalar of expressions.
 
-use pkg::{Date, DateTime, DType};
+use pkg::{DType, Date, DateTime};
 
 /// A single cell. A categorical cell reads as `Str`.
 ///

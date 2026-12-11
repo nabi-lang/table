@@ -1,7 +1,7 @@
 //! Building tables: the `table!` literal, records of a struct
 //! (`#[derive(Record)]`, or `Record` by hand), cells from Nabi values.
 
-use pkg::{Column, Date, DateTime, DType, Table, Value};
+use pkg::{Column, DType, Date, DateTime, Table, Value};
 
 /// A Nabi value that is one cell.
 ///
